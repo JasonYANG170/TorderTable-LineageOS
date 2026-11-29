@@ -1,0 +1,29 @@
+name: Prepare pinned LineageOS GSI
+
+on: workflow_dispatch
+
+permissions:
+  contents: read
+
+jobs:
+  gsi:
+    runs-on: ubuntu-24.04
+    strategy:
+      matrix:
+        variant: [gapps, vanilla]
+    env:
+      VARIANT: ${{ matrix.variant }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install image tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y android-sdk-libsparse-utils xxd zstd
+      - name: Validate and compress the GSI
+        run: bash build/prepare-gsi.sh "$VARIANT" "$RUNNER_TEMP/gsi" output
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r10d-lineageos-gsi-${{ matrix.variant }}
+          path: output/
+          if-no-files-found: error
+          compression-level: 0

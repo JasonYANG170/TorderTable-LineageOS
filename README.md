@@ -10,6 +10,12 @@ Torder R10D 平板的 LineageOS 21 适配和镜像打包工程，提供 GApps �
 
 ## 构建
 
+### GitHub Actions
+
+手动运行 **Prepare pinned LineageOS GSI**。工作流从锁定的上游地址下载 GApps 和 Vanilla GSI，检查压缩包与展开后的系统镜像，产出 `.img.zst`。R10D 板级整盘封装使用下方的本地流程。
+
+### 本地打包
+
 使用 Linux 或 WSL Ubuntu，从本机准备 R10D 板级输入。GSI 下载地址和版本信息见 `build/versions.json`。打包入口支持预先下载的 GSI，也可按锁定信息下载对应版本。
 
 ~~~bash
