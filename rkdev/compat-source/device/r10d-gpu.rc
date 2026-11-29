@@ -1,0 +1,14 @@
+# Validated RK3566 profile: retain stock governor, maximum and thermal policy.
+# Default: 400 MHz floor after boot. Persistent opt-out: gpu_floor=stock.
+on property:sys.boot_completed=1
+    write /sys/class/devfreq/fde60000.gpu/min_freq 400000000
+    trigger r10d-gpu-restore-choice
+
+on r10d-gpu-restore-choice && property:persist.vendor.r10d.gpu_floor=stock
+    write /sys/class/devfreq/fde60000.gpu/min_freq 200000000
+
+on property:persist.vendor.r10d.gpu_floor=stock
+    write /sys/class/devfreq/fde60000.gpu/min_freq 200000000
+
+on property:persist.vendor.r10d.gpu_floor=balanced
+    write /sys/class/devfreq/fde60000.gpu/min_freq 400000000

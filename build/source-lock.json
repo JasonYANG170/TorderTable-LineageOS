@@ -1,0 +1,11 @@
+{
+  "scope": "Top-level manifests and helper repositories only; all child projects must be locked after repo sync",
+  "lineageos": {
+    "manifest_url": "https://github.com/LOS21-pre-QPR2/android.git",
+    "manifest_commit": "f2d54b154caeab392c22cb5a3ae7fc960ed5316d",
+    "builder_url": "https://github.com/AndyCGYan/lineage_build_unified.git",
+    "builder_commit": "301f406f6d0f213798afffb3be5c367cb8d20f2d",
+    "patches_url": "https://github.com/AndyCGYan/lineage_patches_unified.git",
+    "patches_commit": "01a11cee86eeef3fffa744c8efa37985d28312fc"
+  }
+}

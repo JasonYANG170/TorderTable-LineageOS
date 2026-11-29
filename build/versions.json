@@ -1,0 +1,20 @@
+{
+  "lineageos-gapps": {
+    "url": "https://downloads.sourceforge.net/project/andyyan-gsi/lineage-21-td/lineage-21.0-20250621-UNOFFICIAL-arm64_bgN-signed.img.gz",
+    "compressed_sha256": "2ad81102b6902737c182d791f0f88c0c1e31aa11e7f7d0c3e3864c49b04a4aa6",
+    "system_sha256": "b32fdc8fe20641703fc1e9cec3cc630d2483838cef1b81d2785391feb186ec72",
+    "revision": "1-lineageos21-20250621-gapps-r10d-fixed-vendor-graphics-gpu-v3",
+    "previous_full_sha256": "3f268283719f51848cd513fdc8119a3f03420b54db331fc94b5d375869871ae4",
+    "full_sha256": "014baf5850ce955bcc5a4ba3e585c120d140b759e97a9b6f6ed2c11391025739",
+    "vendor_graphics_sha256": "ea2e677504f3466e659bb19d2f8c17b1811c7afaff5fddbe281224a11c1c16f6"
+  },
+  "lineageos-vanilla": {
+    "url": "https://downloads.sourceforge.net/project/andyyan-gsi/lineage-21-td/lineage-21.0-20250621-UNOFFICIAL-arm64_bvN.img.gz",
+    "compressed_sha256": "9862ebdb6626d09f740cd66d353559fecd8c732f752be9210573c503eff8d045",
+    "system_sha256": "afaf841f4abc93a14d47597003c565659a773de43b263051a88489ab5fad6e59",
+    "revision": "1-lineageos21-20250621-vanilla-r10d-fixed-vendor-graphics-gpu-v3",
+    "previous_full_sha256": "a5c0a8850031960a20b88deafb1fce784b4029570df17ba171c4848e8770a85e",
+    "full_sha256": "268defd11b3f0eb44dbe655c923f50318419fca52c14642a8413c6660516ef4d",
+    "vendor_graphics_sha256": "ea2e677504f3466e659bb19d2f8c17b1811c7afaff5fddbe281224a11c1c16f6"
+  }
+}

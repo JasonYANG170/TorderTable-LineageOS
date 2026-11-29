@@ -1,0 +1,11 @@
+{
+  "source_repository": "https://github.com/LubanCat/tools",
+  "commit": "210be81d659a6bc4e7a648744ae77837f394be0f",
+  "path": "linux/Linux_Pack_Firmware/rockdev",
+  "chip_flag": "-RK3568",
+  "storage_flag": "-storage:EMMC",
+  "files": {
+    "afptool": "c5ff2f9ac587bf47c808c1a0c1e2f78a6d9c582f7a6fb9e8be5beb7b17b634fd",
+    "rkImageMaker": "7540d0aef29fa77c745f9ca3edc8100e0055346497386cdb2e813c2d9832dcc7"
+  }
+}
